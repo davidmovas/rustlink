@@ -1,2 +1,2 @@
-mod rate_limit;
-mod auth;
+pub mod auth;
+pub mod rate_limit;
