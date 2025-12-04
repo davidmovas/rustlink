@@ -1,0 +1,8 @@
+id BIGSERIAL PRIMARY KEY
+original_url TEXT NOT NULL
+short_code VARCHAR(10) UNIQUE NOT NULL
+custom_alias BOOLEAN DEFAULT false
+clicks_count INTEGER DEFAULT 0
+created_at TIMESTAMPTZ DEFAULT NOW()
+expires_at TIMESTAMPTZ
+user_id INTEGER REFERENCES users(id)
